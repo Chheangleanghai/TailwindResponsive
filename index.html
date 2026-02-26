@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./src/output.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+<style>
+    header{
+        background-image: url(https://i.pinimg.com/1200x/23/57/65/2357651e0b9fea99cb78117f0f0645dd.jpg);
+        background-repeat: no-repeat;
+        height: 100vh;
+        background-position: center;
+        background-size: cover;
+        position: relative;
+    }
+    @media screen and (max-width: 800px) {
+        header{
+            height: 50vh;
+        }
+    }
+    .menu a{
+        transition: all 200ms ease-in-out;
+        color: white;
+        padding: 10px 15px;
+        display: block;
+        border-radius: 7px;
+    }
+    .menu a:hover{
+        color: gold;
+        background-color: #3d3b3ee4;
+    }
+</style>
+<body>
+    <header class="relative">
+        <nav class="w-[90%] md:w-[80%] bg-white/10 shadow-lg h-20 flex justify-between px-4 md:px-10 lg:px-20 items-center mt-5 rounded-full mx-auto absolute left-0 right-0">
+            <div class="logo">
+                <img class="w-14 h-14 rounded-full" src="https://i.pinimg.com/736x/78/7d/1a/787d1a20658b301244a98317b4441f06.jpg" alt="">
+            </div>
+            
+            <!-- Desktop Menu -->
+            <div class="menu hidden md:block">
+                <ul class="flex items-center">
+                    <li><a href="">Home</a></li>
+                    <li><a href="">About</a></li>
+                    <li><a href="">Contact</a></li>
+                    <li><a href="">Service</a></li>
+                    <li><a href="">Other</a></li>
+                    <li><a href=""><i class="bi bi-box-arrow-in-right text-white text-xl"></i></a></li>
+                    <li><a href=""><i class="bi bi-plus-circle text-white text-xl"></i></a></li>
+                </ul>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button class="md:hidden text-white text-2xl">
+                <i class="bi bi-list"></i>
+            </button>
+        </nav>
+
+        <!-- Hero Buttons -->
+        <div class="absolute px-32 text-white top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 flex flex-col sm:flex-row gap-4 w-full  justify-center">
+            <button class="bg-gray-200/20 font-medium px-6 sm:px-9 py-3 rounded-3xl text-lg sm:text-xl shadow-white shadow-sm hover:-translate-y-0.5 cursor-pointer duration-250 hover:shadow-md backdrop-blur-sm">Buy it now</button>
+            <button class="bg-gray-200/20 font-medium px-6 sm:px-9 py-3 rounded-3xl text-lg sm:text-xl shadow-white shadow-sm hover:-translate-y-0.5 cursor-pointer duration-250 hover:shadow-md backdrop-blur-sm">Shop Now</button>
+        </div>
+    </header>
+
+    <main class="mt-10 mb-20">
+        <h1 class="text-center font-medium text-2xl sm:text-3xl px-4">Feature Of Car</h1>
+        <div class="w-[90%] mx-auto gap-6 mt-10 grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+           
+            <!-- Card 2 -->
+            <div class="card bg-gray-100 pb-3 relative rounded-lg overflow-hidden hover:shadow-lg transition-shadow ">
+               <div class="h-44 sm:h-64 w-full overflow-hidden">
+                <img class=" w-full h-full  object-cover cursor-pointer hover:scale-108 duration-300" src="https://i.pinimg.com/736x/10/36/43/1036438f26e29568030077e27e78f769.jpg" alt="">
+               </div>
+                <div class="text px-4 z-50">
+                    <p class="font-medium text-md sm:text-xl">Car Lambo</p>
+                    <p class="line-clamp-2 text-gray-700 text-xs sm:text-sm">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae, dolorem.</p>
+                    <div class="start text-amber-400 text-xs sm:text-sm">
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-half"></i>
+                    </div>
+                    <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-2 sm:gap-0">
+                        <span class="font-medium text-lg sm:text-2xl">$30000</span>
+                        <button class="bg-black cursor-pointer text-white px-3 py-2 rounded-lg text-sm w-full sm:w-auto hover:bg-gray-800 transition-colors">View Car</button>
+                    </div>
+                    <button class="bg-red-500 text-white rounded-lg px-2 py-1 absolute top-3 right-3 text-xs sm:text-sm hover:bg-red-600 transition-colors">10%</button>
+                </div>
+            </div>
+            <div class="card bg-gray-100 pb-3 relative rounded-lg overflow-hidden hover:shadow-lg transition-shadow ">
+               <div class="h-44 sm:h-64 w-full overflow-hidden">
+                <img class=" w-full h-full  object-cover cursor-pointer hover:scale-108 duration-300" src="https://i.pinimg.com/736x/18/e8/cb/18e8cb4b39cc91d39870c8cfed3db9fb.jpg" alt="">
+               </div>
+                <div class="text px-4 z-50">
+                    <p class="font-medium text-md sm:text-xl">Car Lambo</p>
+                    <p class="line-clamp-2 text-gray-700 text-xs sm:text-sm">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae, dolorem.</p>
+                    <div class="start text-amber-400 text-xs sm:text-sm">
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-half"></i>
+                    </div>
+                    <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-2 sm:gap-0">
+                        <span class="font-medium text-lg sm:text-2xl">$30000</span>
+                        <button class="bg-black cursor-pointer text-white px-3 py-2 rounded-lg text-sm w-full sm:w-auto hover:bg-gray-800 transition-colors">View Car</button>
+                    </div>
+                    <button class="bg-red-500 text-white rounded-lg px-2 py-1 absolute top-3 right-3 text-xs sm:text-sm hover:bg-red-600 transition-colors">10%</button>
+                </div>
+            </div>
+            
+            <div class="card bg-gray-100 pb-3 relative rounded-lg overflow-hidden hover:shadow-lg transition-shadow ">
+               <div class="h-44 sm:h-64 w-full overflow-hidden">
+                <img class=" w-full h-full  object-cover cursor-pointer hover:scale-108 duration-300 " src="https://i.pinimg.com/736x/29/71/e0/2971e0628c731fe52540499cca184fd1.jpg" alt="">
+               </div>
+                <div class="text px-4 z-50">
+                    <p class="font-medium text-md sm:text-xl">Car Lambo</p>
+                    <p class="line-clamp-2 text-gray-700 text-xs sm:text-sm">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae, dolorem.</p>
+                    <div class="start text-amber-400 text-xs sm:text-sm">
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-half"></i>
+                    </div>
+                    <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-2 sm:gap-0">
+                        <span class="font-medium text-lg sm:text-2xl">$30000</span>
+                        <button class="bg-black cursor-pointer text-white px-3 py-2 rounded-lg text-sm w-full sm:w-auto hover:bg-gray-800 transition-colors">View Car</button>
+                    </div>
+                    <button class="bg-red-500 text-white rounded-lg px-2 py-1 absolute top-3 right-3 text-xs sm:text-sm hover:bg-red-600 transition-colors">10%</button>
+                </div>
+            </div>
+            <div class="card bg-gray-100 pb-3 relative rounded-lg overflow-hidden hover:shadow-lg transition-shadow ">
+               <div class="h-44 sm:h-64 w-full overflow-hidden">
+                <img class=" w-full h-full  object-cover cursor-pointer hover:scale-108 duration-300 " src="https://i.pinimg.com/736x/4c/ad/dd/4caddd5de0e086f9c01e791861d4447f.jpg" alt="">
+               </div>
+                <div class="text px-4 z-50">
+                    <p class="font-medium text-md sm:text-xl">Car Lambo</p>
+                    <p class="line-clamp-2 text-gray-700 text-xs sm:text-sm">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae, dolorem.</p>
+                    <div class="start text-amber-400 text-xs sm:text-sm">
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-half"></i>
+                    </div>
+                    <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-2 sm:gap-0">
+                        <span class="font-medium text-lg sm:text-2xl">$30000</span>
+                        <button class="bg-black cursor-pointer text-white px-3 py-2 rounded-lg text-sm w-full sm:w-auto hover:bg-gray-800 transition-colors">View Car</button>
+                    </div>
+                    <button class="bg-red-500 text-white rounded-lg px-2 py-1 absolute top-3 right-3 text-xs sm:text-sm hover:bg-red-600 transition-colors">10%</button>
+                </div>
+            </div>
+            <div class="card bg-gray-100 pb-3 relative rounded-lg overflow-hidden hover:shadow-lg transition-shadow ">
+               <div class="h-44 sm:h-64 w-full overflow-hidden">
+                <img class=" w-full h-full  object-cover cursor-pointer hover:scale-108 duration-300 " src="https://i.pinimg.com/1200x/5c/6a/ce/5c6ace8cf371ab7c006ae587d760c47a.jpg" alt="">
+               </div>
+                <div class="text px-4 z-50">
+                    <p class="font-medium text-md sm:text-xl">Car Lambo</p>
+                    <p class="line-clamp-2 text-gray-700 text-xs sm:text-sm">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae, dolorem.</p>
+                    <div class="start text-amber-400 text-xs sm:text-sm">
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-half"></i>
+                    </div>
+                    <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-2 sm:gap-0">
+                        <span class="font-medium text-lg sm:text-2xl">$30000</span>
+                        <button class="bg-black cursor-pointer text-white px-3 py-2 rounded-lg text-sm w-full sm:w-auto hover:bg-gray-800 transition-colors">View Car</button>
+                    </div>
+                    <button class="bg-red-500 text-white rounded-lg px-2 py-1 absolute top-3 right-3 text-xs sm:text-sm hover:bg-red-600 transition-colors">10%</button>
+                </div>
+            </div>
+            <div class="card bg-gray-100 pb-3 relative rounded-lg overflow-hidden hover:shadow-lg transition-shadow ">
+               <div class="h-44 sm:h-64 w-full overflow-hidden">
+                <img class=" w-full h-full  object-cover cursor-pointer hover:scale-108 duration-300 " src="https://i.pinimg.com/736x/3a/04/92/3a0492e3de727ec067e664495b8c2324.jpg" alt="">
+               </div>
+                <div class="text px-4 z-50">
+                    <p class="font-medium text-md sm:text-xl">Car Lambo</p>
+                    <p class="line-clamp-2 text-gray-700 text-xs sm:text-sm">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae, dolorem.</p>
+                    <div class="start text-amber-400 text-xs sm:text-sm">
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-half"></i>
+                    </div>
+                    <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-2 sm:gap-0">
+                        <span class="font-medium text-lg sm:text-2xl">$30000</span>
+                        <button class="bg-black cursor-pointer text-white px-3 py-2 rounded-lg text-sm w-full sm:w-auto hover:bg-gray-800 transition-colors">View Car</button>
+                    </div>
+                    <button class="bg-red-500 text-white rounded-lg px-2 py-1 absolute top-3 right-3 text-xs sm:text-sm hover:bg-red-600 transition-colors">10%</button>
+                </div>
+            </div>
+            
+            <div class="card bg-gray-100 pb-3 relative rounded-lg overflow-hidden hover:shadow-lg transition-shadow ">
+               <div class="h-44 sm:h-64 w-full overflow-hidden">
+                <img class=" w-full h-full  object-cover cursor-pointer hover:scale-108 duration-300 " src="https://i.pinimg.com/736x/33/c1/5e/33c15e9492c9babaa0be315c2d49b7a1.jpg" alt="">
+               </div>
+                <div class="text px-4 z-50">
+                    <p class="font-medium text-md sm:text-xl">Car Lambo</p>
+                    <p class="line-clamp-2 text-gray-700 text-xs sm:text-sm">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae, dolorem.</p>
+                    <div class="start text-amber-400 text-xs sm:text-sm">
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-half"></i>
+                    </div>
+                    <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-2 sm:gap-0">
+                        <span class="font-medium text-lg sm:text-2xl">$30000</span>
+                        <button class="bg-black cursor-pointer text-white px-3 py-2 rounded-lg text-sm w-full sm:w-auto hover:bg-gray-800 transition-colors">View Car</button>
+                    </div>
+                    <button class="bg-red-500 text-white rounded-lg px-2 py-1 absolute top-3 right-3 text-xs sm:text-sm hover:bg-red-600 transition-colors">10%</button>
+                </div>
+            </div>
+            
+            <div class="card bg-gray-100 pb-3 relative rounded-lg overflow-hidden hover:shadow-lg transition-shadow ">
+               <div class="h-44 sm:h-64 w-full overflow-hidden">
+                <img class=" w-full h-full  object-cover cursor-pointer hover:scale-108 duration-300 " src="https://i.pinimg.com/736x/ff/27/2a/ff272a7b7704e5a8e41537a7eb23d25d.jpg" alt="">
+               </div>
+                <div class="text px-4 z-50">
+                    <p class="font-medium text-md sm:text-xl">Car Lambo</p>
+                    <p class="line-clamp-2 text-gray-700 text-xs sm:text-sm">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae, dolorem.</p>
+                    <div class="start text-amber-400 text-xs sm:text-sm">
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-half"></i>
+                    </div>
+                    <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-2 sm:gap-0">
+                        <span class="font-medium text-lg sm:text-2xl">$30000</span>
+                        <button class="bg-black cursor-pointer text-white px-3 py-2 rounded-lg text-sm w-full sm:w-auto hover:bg-gray-800 transition-colors">View Car</button>
+                    </div>
+                    <button class="bg-red-500 text-white rounded-lg px-2 py-1 absolute top-3 right-3 text-xs sm:text-sm hover:bg-red-600 transition-colors">10%</button>
+                </div>
+            </div>
+         
+        </div>
+    </main>
+</body>
+</html>
